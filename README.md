@@ -8,8 +8,11 @@ I work across **TypeScript**, **JavaScript**, and **Python**, mostly on browser 
 Comfortable with **Electron** and **Chrome extensions**.
 I'm especially interested in **neural networks** and the theory behind them.
 
-## 🚀 Projects
+## 🏆 Competitions
 * 🚗 [Cheap-Drive](https://github.com/KotvicCodes/Cheap-Drive): **1st place in the Codex track at Junction 2026**, a Python dispatcher that picks which delivery orders to win and routes them on time ([film](https://kotviccodes.github.io/Cheap-Drive/video/))
+* ☢️ [Nuclei GO](https://github.com/davidhovorka/strazci-mesicniho-svitu): Built for **HackFJFI 2026**, a Python pipeline that turns gamma spectra into radiation hotspot maps, with a 3D web viewer and an iPad app for viewing hotspots in augmented reality ([film](https://davidhovorka.github.io/strazci-mesicniho-svitu/video/))
+
+## 🚀 Projects
 * 💍 [Phibo](https://github.com/KotvicCodes/Phibo): Local-first browser extension for analysing **Oura** ring data, built with Svelte, TypeScript, and Dexie so health data never leaves the device
 * 💰 [Wealth Tracker](https://github.com/KotvicCodes/Wealth-tracker): Webapp for all the world's billionaires with rankings, analytics and self-updating via a daily cron ([app](https://wealth-tracker-nine-phi.vercel.app/))
 * 🎸 [Monster of Metal](https://www.monsterofmetal.cz): Website made for a metal festival
