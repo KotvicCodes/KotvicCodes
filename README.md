@@ -9,7 +9,7 @@ Comfortable with **Electron** and **Chrome extensions**.
 I'm especially interested in **neural networks** and the theory behind them.
 
 ## 🚀 Projects
-* 💍 [Phibo](https://github.com/KotvicCodes/Phibo): Local-first browser extension for analysing **Oura** ring data, built with Svelte, TypeScript, and Dexie so health data never leaves the device
+* 💍 [Phibo](https://github.com/KotvicCodes/Phibo): Local-first browser extension for analysing **Oura** ring data, built with TS & Dexie so health data never leaves the device
 * 💰 [Wealth Tracker](https://github.com/KotvicCodes/Wealth-tracker): Webapp for all the world's billionaires with rankings, analytics and self-updating via a daily cron ([app](https://wealth-tracker-nine-phi.vercel.app/))
 * 🎸 [Monster of Metal](https://www.monsterofmetal.cz): Website made for a metal festival
 * 📅 [Jaderňácký Rozvrh](https://github.com/KotvicCodes/Jadernacky-Rozvrh): Web app for FNSPE students to build, edit and download timetables
@@ -22,11 +22,11 @@ I'm especially interested in **neural networks** and the theory behind them.
 
 ## 🏆 Competitions
 * 🚗 [Cheap-Drive](https://github.com/KotvicCodes/Cheap-Drive): **1st place in the Codex track at [Junction 2026](https://2026.hackjunction.com/)**, a Python dispatcher that picks which delivery orders to win and routes them on time ([film](https://kotviccodes.github.io/Cheap-Drive/video/))
-* ☢️ [Nuclei GO](https://github.com/DavidHovorka/Nuclei-GO): Built for **[HackFJFI 2026](https://hackfjfi.com/)**. Python pipeline that turns gamma spectra into radiation maps, with a 3D web viewer & an iPad app for viewing hotspots in augmented reality ([film](https://davidhovorka.github.io/strazci-mesicniho-svitu/video/))
+* ☢️ [Nuclei GO](https://github.com/DavidHovorka/Nuclei-GO): Built for **[HackFJFI 2026](https://hackfjfi.com/)**. Python pipeline that turns gamma spectra into radiation maps, with 3D web viewer & iPad app for viewing hotspots in augmented reality ([film](https://davidhovorka.github.io/strazci-mesicniho-svitu/video/))
 
 ## 🎓 Academic Projects
 * 🔬 [FyS](https://github.com/KotvicCodes/FyS): Physics research project measuring detector output with a Raspberry Pi Pico, analysing captured signal data in Python
-* 🧩 [ZALG](https://github.com/KotvicCodes/ZALG): Python coursework in data structures and algorithms, with a command-line tool for factoring and expanding polynomials
+* 🧩 [ZALG](https://github.com/KotvicCodes/ZALG): Python coursework in data structures & algorithms, with a CLI tool for factoring and expanding polynomials
 * 🐍 [ZPRO](https://github.com/KotvicCodes/ZPRO): Intro Python exercises, from prime-finding scripts to small simulations
 
 ## 📫 Contacts
