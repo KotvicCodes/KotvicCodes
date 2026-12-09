@@ -9,7 +9,7 @@ Comfortable with **Electron** and **Chrome extensions**.
 I'm especially interested in **neural networks** and the theory behind them.
 
 ## 🚀 Projects
-* 💍 [Phibo](https://github.com/KotvicCodes/Phibo): Local-first browser extension for analysing **Oura** ring data, built with TS & Dexie so health data never leaves the device
+* 💍 [Phibo](https://github.com/KotvicCodes/Phibo): Local-first browser extension for analysing **Oura** data, built with TS & Dexie so health data never leaves the device
 * 💰 [Wealth Tracker](https://github.com/KotvicCodes/Wealth-tracker): Webapp for all the world's billionaires with rankings, analytics and self-updating via a daily cron ([app](https://wealth-tracker-nine-phi.vercel.app/))
 * 🎸 [Monster of Metal](https://www.monsterofmetal.cz): Website made for a metal festival
 * 📅 [Jaderňácký Rozvrh](https://github.com/KotvicCodes/Jadernacky-Rozvrh): Web app for FNSPE students to build, edit and download timetables
